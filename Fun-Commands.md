@@ -1,3 +1,17 @@
-## If a command is useless, it's probably a joke command and has no real reason to exist.
+# A list of fun commands.
+### Chat  Cmds
+DababyCmd
 
+AutoChatCmd
+### Visual Cmds
+ShaderCmd
 
+FulldarkCmd
+
+TacoCmd
+### Movement Cmds
+SlideCmd
+### Other Cmds
+PotionCmd
+
+TestCmd
